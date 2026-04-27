@@ -62,4 +62,3 @@
 
 - [docs/design-summary.md](docs/design-summary.md)：设计背景、输入参数、结构方案与初步结果摘要
 - [drawings/README.md](drawings/README.md)：图纸目录说明
-- [docs/document-note.md](docs/document-note.md)：公开说明书整理方式
